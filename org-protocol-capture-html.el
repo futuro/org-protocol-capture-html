@@ -2,7 +2,10 @@
 
 ;; URL: https://github.com/alphapapa/org-protocol-capture-html
 ;; Version: 0.1-pre
-;; Package-Requires: ((emacs "24.4"))
+;; Name: org-protocol-capture-html
+;; Package-Requires: ((emacs "24.4")
+;;                    (s "1.12.0")
+;;                    (org "9.3"))
 
 ;;; Commentary:
 
